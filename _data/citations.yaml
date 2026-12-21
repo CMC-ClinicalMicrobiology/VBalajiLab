@@ -1,5 +1,14 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1093/tropej/fmag082
+  title: pendingpublications
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://doi.org/hcrv28
+  orcid: 0000-0002-8662-4257
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1099/acmi.0.001252.v2
   title: 'From Quellung to Genomics: Comparative Evaluation of Six WGS-Based Serotyping
     Tools for Streptococcus pneumoniae Surveillance in High-Burden Settings'
@@ -360,7 +369,7 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: issn:15565068
-  title: ISSN 1556-5068 - Social Science Research Network
+  title: Making sure you're not a bot!
   authors: []
   publisher: ''
   date: ''
@@ -2474,7 +2483,7 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: issn:09729607
-  title: ISSN 0972-9607 - Indian Journal of Practical Pediatrics
+  title: Making sure you're not a bot!
   authors: []
   publisher: ''
   date: ''
@@ -5466,7 +5475,7 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: issn:00045772
-  title: ISSN 0004-5772 - Journal of Association of Physicians of India
+  title: Making sure you're not a bot!
   authors: []
   publisher: ''
   date: ''
@@ -6889,7 +6898,7 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: issn:09756299
-  title: ISSN 0975-6299 - International Journal of Pharma and Bio sciences
+  title: Making sure you're not a bot!
   authors: []
   publisher: ''
   date: ''
@@ -7523,7 +7532,7 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: issn:09747559
-  title: ISSN 0974-7559 - Indian pediatrics (Online)
+  title: Making sure you're not a bot!
   authors: []
   publisher: ''
   date: ''
@@ -7546,7 +7555,7 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: issn:09715916
-  title: ISSN 0971-5916 - Indian journal of medical research (New Delhi)
+  title: Making sure you're not a bot!
   authors: []
   publisher: ''
   date: ''
@@ -7578,7 +7587,7 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: issn:09751491
-  title: ISSN 0975-1491 - International journal of pharmacy and pharmaceutical sciences
+  title: Making sure you're not a bot!
   authors: []
   publisher: ''
   date: ''
